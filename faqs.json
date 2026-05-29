@@ -1,0 +1,34 @@
+[
+    {
+        "question": "what are your services",
+        "answer": "We offer WhatsApp Automation, Web Design, SEO Optimization, Social Media Management, AI Chatbots, and Digital Marketing. Type *services* for full details."
+    },
+    {
+        "question": "how to order",
+        "answer": "Simply tell us your requirements and we will send you a detailed quote within 24 hours. Type *order* for step-by-step instructions."
+    },
+    {
+        "question": "payment methods",
+        "answer": "We accept JazzCash, EasyPaisa, and direct bank transfer. All payments are 100% secure."
+    },
+    {
+        "question": "refund policy",
+        "answer": "We offer a 7-day refund policy on all services. If you are not satisfied, we will make it right or issue a full refund."
+    },
+    {
+        "question": "delivery time",
+        "answer": "Most projects are delivered within 3–7 working days. Complex projects may take longer. We always keep you updated on progress."
+    },
+    {
+        "question": "discount",
+        "answer": "We offer a 10% discount on your first order! Contact our team to claim it. We also offer special discounts for long-term clients."
+    },
+    {
+        "question": "international clients",
+        "answer": "Yes! We proudly serve clients worldwide. All our services are delivered online so location is never a barrier. 🌍"
+    },
+    {
+        "question": "support",
+        "answer": "We offer email and WhatsApp support during working hours (Mon–Sat). Premium plan clients get 24/7 priority support."
+    }
+]
